@@ -1,4 +1,4 @@
-# Welcome to your MY project ( TechZephyr )
+## TechZephyr 
 
 ## Project info
 
